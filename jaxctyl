@@ -110,3 +110,4 @@ php artisan p:user:make
 
 
 echo -e "${YEL}? Successfully completed installation! Next: configure Nginx & SSL.${NC}"
+
